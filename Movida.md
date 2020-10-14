@@ -1,6 +1,5 @@
-#Smash
-
-De beio a kk>:/
+# SMASH
+## De beio a kk>:/
 
 [HOME](Home)
 
